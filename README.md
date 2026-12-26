@@ -15,14 +15,15 @@ This repository contains the dataset and analysis code for the paper:
 If you use our dataset or analysis code in your work, please cite our paper as below.
 
 ```
-@inproceedings{kalhor-2026-percept,
-  title     = {PERCEPT: A Corpus for POS Tagging and Analysis of Persian-English Code-Mixing,
-  author    = {Kalhor, Ghazal and Jafari, Zahra and Shahbazi, Amirarsalan and Bahrak, Behnam},
-  booktitle = {Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics: Student Research Workshop},
-  month     = nov,
-  year      = {2026},
-  address   = {Hengqin, China},
-  publisher = {Association for Computational Linguistics},
-  doi       = {https://doi.org/10.48550/arXiv.2608.10109}
+@inproceedings{kalhor-etal-2026-percept,
+    title = "{PERCEPT}: A Corpus for {POS} Tagging and Analysis of {P}ersian-{E}nglish Code-Mixing",
+    author = "Kalhor, Ghazal  and Jafari, Zahra  and Shahbazi, Amirarsalan  and Bahrak, Behnam",
+    booktitle = "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the {A}sia-Pacific Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 4: Student Research Workshop)",
+    month = nov,
+    year = "2026",
+    address = "Hengqin, Zhuhai, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.aacl-srw.39/",
+    pages = "492--509",
 }
 ```
